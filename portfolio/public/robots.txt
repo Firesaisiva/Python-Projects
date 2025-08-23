@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://yourportfolio.com/sitemap.xml
+
+# Optional: Block specific paths (if any)
+# Disallow: /private/
+# Disallow: /admin/
